@@ -3,7 +3,7 @@
 const NAME = 'jkquiz', STORE = NAME + '-1';
 const FIXED = /^$/, OUTSIDE = /^$/;
 importScripts('jk/quiz.js'); // 作品の一覧(self.JQ)
-const CORE = ['./', 'jk/ui.js', 'jk/ui.css', 'jk/quiz.js', 'manifest.webmanifest', 'images/app/192.png', ...self.JQ.flatMap((r) => [`jk/q/${r.f}.webp`, `jk/a/${r.f}.webp`])];
+const CORE = ['./', 'jk/ui.js', 'jk/ui.css', 'jk/quiz.js', 'manifest.webmanifest', 'images/app/192.png', 'images/logo.webp', ...self.JQ.flatMap((r) => [`jk/q/${r.f}.webp`, `jk/a/${r.f}.webp`])];
 
 const keyOf = (href) => { const u = new URL(href, self.registration.scope); return u.origin === location.origin ? u.origin + u.pathname : u.href; }; // ?v= などが付いていても、同じファイル
 const mark = (r) => r.headers.get('etag') || r.headers.get('last-modified');
